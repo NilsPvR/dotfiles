@@ -109,6 +109,7 @@
       onlyoffice-desktopeditors
       gimp
       inkscape
+      deezer-enhanced
     ];
   };
 
