@@ -110,6 +110,7 @@
       gimp
       inkscape
       deezer-enhanced
+      discord
     ];
   };
 
